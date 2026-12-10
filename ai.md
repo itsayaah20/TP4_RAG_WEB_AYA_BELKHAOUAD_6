@@ -18,4 +18,3 @@ d'un assistant IA (Claude).
 - Je comprends le rôle de chaque composant et je peux expliquer le fonctionnement
   du RAG, du routage et de la transformation de la question dans l'application.
 
-*Section à adapter librement pour refléter précisément ton propre travail.*
