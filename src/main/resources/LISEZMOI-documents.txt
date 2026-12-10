@@ -1,0 +1,17 @@
+Fichiers PDF a placer dans ce repertoire (src/main/resources)
+=============================================================
+
+L'application fait du RAG sur 2 fichiers PDF (routage entre les 2 sources) :
+
+1) rag.pdf
+   -> Support de cours sur le RAG.
+      http://richard.grin.free.fr/emsi/rabat-ia/supports/rag.pdf
+
+2) langchain4j.pdf
+   -> Support de cours sur LangChain4j.
+      http://richard.grin.free.fr/emsi/rabat-ia/supports/langchain4j.pdf
+
+Ces 2 fichiers sont charges au demarrage par RagService (ClassPathDocumentLoader).
+Ils ne sont pas inclus dans le depot (binaires) : ajoutez-les ici avant de lancer
+l'application. Pour utiliser d'autres PDF, modifiez DOC_1 / DOC_2 dans RagService.java
+et adaptez les descriptions du routeur.

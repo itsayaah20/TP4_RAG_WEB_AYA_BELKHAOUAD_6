@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core"
+      xmlns:p="http://primefaces.org/ui"
+      xmlns:pt="jakarta.faces.passthrough">
+<h:head>
+    <title>TP 4 - RAG</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <h:outputStylesheet name="css/style.css"/>
+    <h:outputScript name="js/script.js"/>
+</h:head>
+<h:body>
+    <h:form id="form">
+
+        <div class="entete">
+            <h1>Chat RAG avec Gemini</h1>
+            <span class="sous-titre">TP 4 - RAG (LangChain4j)</span>
+        </div>
+
+        <h:messages id="messages" globalOnly="true" showDetail="true" styleClass="erreurs"/>
+
+        <h:panelGrid columns="2" columnClasses="gauche,droite" styleClass="grille" cellpadding="8">
+
+            <h:panelGroup>
+                <h:panelGrid columns="1">
+                    <h:outputText styleClass="info-rag" value="#{bb.infoRag}"/>
+
+                    <h:outputLabel for="question" value="Question"/>
+                    <h:inputTextarea id="question" rows="5" cols="50" value="#{bb.question}"
+                                     pt:placeholder="Posez une question sur le contenu des PDF... (Ctrl+Entrée pour envoyer)"/>
+                    <h:panelGroup styleClass="rangee-boutons">
+                        <h:commandButton id="envoyer" value="Envoyer" action="#{bb.envoyer}"
+                                         styleClass="btn btn-principal"/>
+                        <h:commandButton value="Nouveau chat" action="#{bb.nouveauChat}" immediate="true"
+                                         styleClass="btn btn-secondaire"/>
+                        <button type="button" class="btn btn-copier"
+                                onclick="copierTexte('form:question', this); return false;">Copier la question</button>
+                    </h:panelGroup>
+
+                    <h:outputLabel for="reponse" value="Réponse"/>
+                    <h:inputTextarea id="reponse" rows="5" cols="50" readonly="true" value="#{bb.reponse}"/>
+                    <button type="button" class="btn btn-copier"
+                            onclick="copierTexte('form:reponse', this); return false;">Copier la réponse</button>
+                </h:panelGrid>
+            </h:panelGroup>
+
+            <h:panelGroup>
+                <h:outputLabel for="conversation" value="Conversation"/>
+                <br/>
+                <h:inputTextarea id="conversation" rows="22" cols="50" readonly="true"
+                                 value="#{bb.conversation}"/>
+                <br/>
+                <button type="button" class="btn btn-copier"
+                        onclick="copierTexte('form:conversation', this); return false;">Copier la conversation</button>
+            </h:panelGroup>
+
+        </h:panelGrid>
+    </h:form>
+</h:body>
+</html>
