@@ -32,7 +32,7 @@ import java.util.Map;
 public class RagService {
 
     private static final String DOC_1 = "rag.pdf";
-    private static final String DOC_2 = "langchain4j.pdf";
+    private static final String DOC_2 = "audit-rag-mcp.pdf";
 
     private static final int TAILLE_SEGMENT = 300;
     private static final int CHEVAUCHEMENT = 30;
@@ -73,7 +73,7 @@ public class RagService {
         descriptions.put(retriever1,
                 "Support de cours sur le RAG : récupération augmentée, embeddings, bases vectorielles.");
         descriptions.put(retriever2,
-                "Support de cours sur LangChain4j : API Java, modèles de chat, outils, prompts, templates.");
+                "Document sur l'audit d'un assistant IA basé sur le RAG et le protocole MCP (Model Context Protocol).");
         QueryRouter queryRouter = new LanguageModelQueryRouter(chatModel, descriptions);
 
         this.retrievalAugmentor = DefaultRetrievalAugmentor.builder()

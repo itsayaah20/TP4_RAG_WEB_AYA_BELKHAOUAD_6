@@ -4,7 +4,7 @@ Reprise de l'application Web du TP 2 (Jakarta EE, JSF/PrimeFaces, Gemini), **enr
 
 ## Fonctionnalités RAG ajoutées (≥ 2, comme demandé)
 
-- **2 fichiers PDF** pour le RAG : `rag.pdf` et `langchain4j.pdf` (voir
+- **2 fichiers PDF** pour le RAG : `rag.pdf` et `audit-rag-mcp.pdf` (voir
   [`LISEZMOI-documents.txt`](src/main/resources/LISEZMOI-documents.txt)).
 - **Test 3 — Routage** : un `LanguageModelQueryRouter` choisit, pour chaque question, le PDF le plus pertinent.
 - **Test 2 — Transformation de la question** : un `CompressingQueryTransformer` reformule les questions
@@ -14,7 +14,7 @@ Reprise de l'application Web du TP 2 (Jakarta EE, JSF/PrimeFaces, Gemini), **enr
 
 1. **JDK 25**, serveur **Payara 7** (Jakarta EE 11, Web Profile).
 2. Variable d'environnement `GEMINI_KEY` = votre clé API Gemini.
-3. Déposer `rag.pdf` et `langchain4j.pdf` dans `src/main/resources`.
+3. Les 2 PDF (`rag.pdf`, `audit-rag-mcp.pdf`) sont déjà dans `src/main/resources`.
 
 ## Architecture
 
